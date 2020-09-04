@@ -9,7 +9,8 @@ Logo created via hatchful - a free logo mockup maker
 * Vue.js
 ## CSS library
 * tailwind.css
-* fontawesome.css
+* animate.css - for animations
+* fontawesome.css - for icons
 # Backend
 * PHP
 * mySQL
